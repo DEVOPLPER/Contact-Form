@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+}
+
+/* Main Container */
+.container{
+    width:900px;
+}
+
+/* White Card */
+.contact-box{
+    display:flex;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    overflow:hidden;
+}
+
+/* Left Side */
+.left{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.left img{
+    width:100%;
+    max-width:350px;
+}
+
+/* Right Side */
+.right{
+    width:50%;
+    padding:40px;
+}
+
+.right h2{
+    margin-bottom:20px;
+    color:#6a11cb;
+}
+
+.right input,
+.right textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:none;
+    background:#f3f3f3;
+    border-radius:5px;
+    font-size:14px;
+}
+
+.right textarea{
+    resize:none;
+    height:100px;
+}
+
+.right button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    background:linear-gradient(90deg,#6a11cb,#9c27b0);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.right button:hover{
+    opacity:0.9;
+}
+
+.contact {
+  border-radius: 20px;
+}
